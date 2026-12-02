@@ -88,7 +88,7 @@ This list updates itself. My newest project is always at the top.
 
 ## Beyond the day job
 
-- **Author.** I wrote [A.L.L.I.E.D: Accelerated Learning Lessons In Education Development](https://notionpress.com/author/srisesha_v), an award-winning book for teachers and school leaders, based on what I learned as a Teach For India fellow.
+- **Author.** I wrote [A.L.L.I.E.D: Accelerated Learning Lessons In Education Development](https://notionpress.com/author/srisesha_v), a book for teachers and school leaders, based on what I learned as a Teach For India fellow. It won three awards in 2022: first rank in the LiFT Award (Education), Book Honour and Sahityakosh Samman.
 - **Writer.** On [LinkedIn](https://www.linkedin.com/in/sriseshav/), I write about using AI responsibly. One example: how ad algorithms can push gambling ads to people who never looked for them.
 - **Volunteer.** I served as a volunteer board director with the International Coaching Federation in Vancouver.
 

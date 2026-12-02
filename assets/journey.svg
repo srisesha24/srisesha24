@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 350" width="1200" height="350" role="img" aria-labelledby="t d">
+<title id="t">My qualifications and certifications</title><desc id="d">BSc in Hospitality and Hotel Administration. ICF Associate Certified Coach. NLP Master Practitioner and Emotional Intelligence Master Coach. ATD Master Instructional Designer. Mental Health First Aid, ASIST, safeTALK and Motivational Interviewing. MBA in Management and Change at Sprott School of Business.</desc>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.flow{animation:flow 1.8s linear infinite}
+@keyframes flow{to{stroke-dashoffset:-48}}
+.node{transform-box:fill-box;transform-origin:center;animation:node 9s ease-in-out infinite}
+@keyframes node{0%{transform:scale(1)}4%{transform:scale(1.7)}14%{transform:scale(1)}100%{transform:scale(1)}}
+.n2{animation-delay:1.5s}.n3{animation-delay:3s}.n4{animation-delay:4.5s}.n5{animation-delay:6s}.n6{animation-delay:7.5s}
+.now{transform-box:fill-box;transform-origin:center;animation:now 2.4s ease-out infinite}
+@keyframes now{0%{transform:scale(1);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.orb{animation:orb 12s ease-in-out infinite alternate}
+@keyframes orb{to{transform:translate(-60px,30px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1736"/><stop offset=".55" stop-color="#1E1B4B"/><stop offset="1" stop-color="#0E5A6B"/></linearGradient><linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5EEAD4"/><stop offset=".5" stop-color="#7DD3FC"/><stop offset="1" stop-color="#FBBF24"/></linearGradient><clipPath id="clip"><rect width="1200" height="350" rx="28"/></clipPath><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter></defs>
+
+<g clip-path="url(#clip)">
+  <rect width="1200" height="350" fill="url(#bg)"/>
+  <g filter="url(#blur)">
+    <circle class="orb" cx="1100" cy="330" r="120" fill="#FBBF24" fill-opacity=".16"/>
+    <circle class="orb" cx="80" cy="20" r="110" fill="#A78BFA" fill-opacity=".24"/>
+  </g>
+</g>
+<path d="M40 200 L150 200 C240 200,240 170,330 170 S420 200,510 200 S600 170,690 170 S780 200,870 200 S960 170,1050 170 L1150 170" fill="none" stroke="#fff" stroke-opacity=".16" stroke-width="5" stroke-linecap="round"/>
+<path class="flow" d="M40 200 L150 200 C240 200,240 170,330 170 S420 200,510 200 S600 170,690 170 S780 200,870 200 S960 170,1050 170 L1150 170" fill="none" stroke="url(#line)" stroke-width="3.5" stroke-dasharray="14 10" stroke-linecap="round"/>
+<path d="M1142 160 L1156 170 L1142 180" fill="none" stroke="#FBBF24" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+<line x1="150" y1="214" x2="150" y2="238" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="node n1" cx="150" cy="200" r="10" fill="#5EEAD4" stroke="#0B1736" stroke-width="4"/>
+<text x="150" y="262" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">DEGREE</text>
+<text x="150" y="289" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">BSc in Hospitality</text>
+<text x="150" y="313" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">and Hotel Administration</text>
+<line x1="330" y1="132" x2="330" y2="156" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="node n2" cx="330" cy="170" r="10" fill="#5EEAD4" stroke="#0B1736" stroke-width="4"/>
+<text x="330" y="72" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">COACHING</text>
+<text x="330" y="99" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">ICF Associate Certified Coach</text>
+<text x="330" y="123" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">International Coaching Federation</text>
+<line x1="510" y1="214" x2="510" y2="238" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="node n3" cx="510" cy="200" r="10" fill="#5EEAD4" stroke="#0B1736" stroke-width="4"/>
+<text x="510" y="262" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">NLP AND EI</text>
+<text x="510" y="289" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">NLP Master Practitioner</text>
+<text x="510" y="313" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">and Emotional Intelligence Master Coach</text>
+<line x1="690" y1="132" x2="690" y2="156" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="node n4" cx="690" cy="170" r="10" fill="#5EEAD4" stroke="#0B1736" stroke-width="4"/>
+<text x="690" y="72" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">LEARNING DESIGN</text>
+<text x="690" y="99" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Master Instructional Designer</text>
+<text x="690" y="123" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">Association for Talent Development</text>
+<line x1="870" y1="214" x2="870" y2="238" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="node n5" cx="870" cy="200" r="10" fill="#5EEAD4" stroke="#0B1736" stroke-width="4"/>
+<text x="870" y="262" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">WELLBEING</text>
+<text x="870" y="289" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">Mental Health First Aid</text>
+<text x="870" y="313" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">ASIST, safeTALK, Motivational Interviewing</text>
+<line x1="1050" y1="132" x2="1050" y2="156" stroke="#fff" stroke-opacity=".35" stroke-width="2" stroke-dasharray="2 5" stroke-linecap="round"/>
+<circle class="now" cx="1050" cy="170" r="10" fill="#FBBF24"/><circle class="node n6" cx="1050" cy="170" r="10" fill="#FBBF24" stroke="#0B1736" stroke-width="4"/>
+<text x="1050" y="72" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="2.2" fill="#FBBF24">MASTER'S</text>
+<text x="1050" y="99" text-anchor="middle" font-size="19" font-weight="700" fill="#fff">MBA at Sprott</text>
+<text x="1050" y="123" text-anchor="middle" font-size="16" fill="#fff" fill-opacity=".82">Management and Change</text>
+</svg>

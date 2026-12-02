@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-labelledby="t d">
+<title id="t">Let's build learning that lasts and AI people can trust.</title><desc id="d">Say hello on LinkedIn.</desc>
+<style>text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Helvetica,Arial,sans-serif}
+.bg{animation:pan 22s ease-in-out infinite alternate}
+@keyframes pan{to{transform:translateX(-1200px)}}
+.w1{animation:wv 16s linear infinite}
+.w2{animation:wv 11s linear infinite reverse}
+@keyframes wv{to{transform:translateX(-600px)}}
+.go{animation:go 1.6s ease-in-out infinite alternate}
+@keyframes go{to{transform:translateX(7px)}}
+.b1{animation:f1 14s ease-in-out infinite alternate}
+@keyframes f1{to{transform:translate(-80px,20px)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1736"/><stop offset=".25" stop-color="#1E1B4B"/><stop offset=".5" stop-color="#312E81"/><stop offset=".75" stop-color="#0E5A6B"/><stop offset="1" stop-color="#0F766E"/></linearGradient><clipPath id="clip"><rect width="1200" height="220" rx="28"/></clipPath><filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter></defs>
+
+<g clip-path="url(#clip)">
+  <rect class="bg" width="2400" height="220" fill="url(#bg)"/>
+  <g filter="url(#blur)"><circle class="b1" cx="1040" cy="30" r="110" fill="#FB7185" fill-opacity=".34"/>
+  <circle class="b1" cx="140" cy="210" r="110" fill="#A78BFA" fill-opacity=".34"/></g>
+  <path class="w1" d="M0 176 Q150 152 300 176 T600 176 T900 176 T1200 176 T1500 176 T1800 176 V220 H0Z" fill="#fff" fill-opacity=".06"/>
+  <path class="w2" d="M0 194 Q150 176 300 194 T600 194 T900 194 T1200 194 T1500 194 T1800 194 V220 H0Z" fill="#fff" fill-opacity=".08"/>
+</g>
+<text x="600" y="92" text-anchor="middle" font-size="33" font-weight="700" fill="#fff">Let’s build learning that lasts and AI people can trust.</text>
+<g transform="translate(455,118)">
+  <rect width="290" height="50" rx="25" fill="#fff" fill-opacity=".16" stroke="#fff" stroke-opacity=".4"/>
+  <text x="34" y="33" font-size="20" font-weight="600" fill="#fff">Say hello on LinkedIn</text>
+  <path class="go" d="M248 16 L258 25 L248 34" fill="none" stroke="#5EEAD4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>
